@@ -2,6 +2,11 @@
 
 本文件记录 Fish Keeper Console 的版本变更。格式参考 Keep a Changelog，版本号遵循 SemVer。
 
+## [Unreleased]
+
+- 声明 `engines.dsh: ">=0.2.2-rc.3 <0.3.0"`，此前完全没声明 DSH 版本。已验证在 DSH
+  `0.2.2-rc.5` 下加载并跑通 `npm test` 的冒烟脚本。
+
 ## [0.1.1] - 2026-11-11
 
 仅文档与打包元数据，功能与 0.1.0 相同：刷新 npm 页面上的 README（安装说明、界面截图、npm 徽章）。Release 附件 zip 仍为 0.1.0 快照。
